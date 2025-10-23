@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sansico Medica</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- icon -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="Poppins, sans-serif bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <header class="flex items-center justify-between fixed bg-white z-50 w-full px-6 py-4 shadow-md">
+    <div class="flex items-center space-x-2">
+      <!-- <img src="https://via.placeholder.com/40x40?text=+" alt="Logo" class="w-8 h-8"> -->
+      <h1 class="text-xl font-semibold text-red-600">Sansico<span class="text-gray-600">Medica</span></h1>
+    </div>
+    <nav class="hidden md:flex space-x-6 text-gray-700 none">
+      <a href="#" class="text-red-600 font-semibold">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+    <i data-feather="menu" class=""></i></button>
+  </header>
+
+  <!-- Hero Slider -->
+  <section class="relative w-full overflow-hidden">
+    <div id="slider" class="flex transition-transform duration-500">
+      <img src="img/1.png" class="w-full object-cover">
+      <img src="img/2.png" class="w-full object-cover">
+    </div>
+    <button id="prev" class="absolute top-1/2 left-4 bg-red-600 text-white p-2 rounded-full">❮</button>
+    <button id="next" class="absolute top-1/2 right-4 bg-red-600 text-white p-2 rounded-full">❯</button>
+  </section>
+
+  <!-- About Us -->
+  <section class="px-6 py-10 text-center">
+    <h2 class="text-2xl font-bold mb-4">About Us</h2>
+    <p class="text-gray-600 max-w-3xl mx-auto mb-6">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+    <img src="https://via.placeholder.com/300x200" alt="About" class="rounded-lg mx-auto mb-4">
+    <button class="bg-red-600 text-white px-6 py-2 rounded-full hover:bg-red-700">Learn More</button>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section class="bg-gray-50 px-6 py-10 text-center">
+    <h2 class="text-2xl font-bold mb-2">Vision</h2>
+    <p class="text-gray-600 mb-6 max-w-3xl mx-auto">
+      To be a trusted healthcare partner by providing high-quality medical solutions.
+    </p>
+    <h2 class="text-2xl font-bold mb-2">Mission</h2>
+    <p class="text-gray-600 max-w-3xl mx-auto">
+      Delivering innovative and reliable medical products to improve health and well-being.
+    </p>
+  </section>
+
+  <!-- Client -->
+  <section class="px-6 py-10 text-center">
+    <h2 class="text-2xl font-bold mb-6">Client</h2>
+    <div class="flex items-center justify-center space-x-4">
+      <button id="clientPrev" class="bg-red-600 text-white p-2 rounded-full">❮</button>
+      <div id="clientContainer" class="flex space-x-4 overflow-hidden">
+        <div class="w-20 h-20 bg-red-600 rounded-lg"></div>
+        <div class="w-20 h-20 bg-red-600 rounded-lg"></div>
+        <div class="w-20 h-20 bg-red-600 rounded-lg"></div>
+        <div class="w-20 h-20 bg-red-600 rounded-lg"></div>
+      </div>
+      <button id="clientNext" class="bg-red-600 text-white p-2 rounded-full">❯</button>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="bg-gray-50 px-6 py-10 flex flex-col md:flex-row items-center md:space-x-6">
+    <img src="https://via.placeholder.com/400x250" alt="News" class="rounded-lg mb-6 md:mb-0">
+    <div class="text-center md:text-left">
+      <h2 class="text-2xl font-bold mb-2">HOSPEX 2025</h2>
+      <p class="text-gray-600 max-w-lg">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 px-6 py-10">
+    <div class="flex flex-col md:flex-row justify-between space-y-6 md:space-y-0">
+      <div>
+        <h3 class="text-xl font-semibold text-red-600">Sansico<span class="text-gray-700">Medica</span></h3>
+        <p class="text-sm text-gray-600 mt-2 max-w-sm">
+          Grand ITC Permata Hijau, Kantor Diamond No 11 & 12, JL. Arteri Permata Hijau, RT.7/RW.10, Grogol Utara, Kebayoran Lama, Jakarta 12210
+        </p>
+        <div class="flex space-x-3 mt-3 text-red-600 text-xl">
+          <a href="#">🔴</a>
+          <a href="#">📸</a>
+          <a href="#">▶️</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+
+      <form class="flex flex-col space-y-3 w-full max-w-sm">
+        <h3 class="font-semibold text-lg">Contact Me</h3>
+        <input type="text" placeholder="Name*" class="border rounded px-3 py-2">
+        <input type="email" placeholder="Email*" class="border rounded px-3 py-2">
+        <textarea placeholder="Message*" class="border rounded px-3 py-2"></textarea>
+        <input type="text" placeholder="Phone*" class="border rounded px-3 py-2">
+        <button type="submit" class="bg-red-600 text-white py-2 rounded hover:bg-red-700">Submit</button>
+      </form>
+    </div>
+
+    <div class="text-center mt-8 border-t border-gray-300 pt-4">
+      <p class="text-sm text-gray-600">— <span class="font-semibold">Privacy Policy</span> —</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/home.js"></script>
+
+   <!-- javascript icon -->
+  <script>
+    feather.replace();
+  </script>
+ 
+</body>
+</html>
